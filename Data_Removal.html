@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Data Removal Concept · India</title>
+<meta name="claude:search" content="Premium concept website for a privacy service in India that finds public listings exposing your mobile number and sends removal requests. Animated hero where a phone number is redacted, a scrolling ticker of spam call types, a how-it-works section, a clickable dark demo window (number, demo OTP, scan, authorise, dashboard) and a subscription section. Black and white design. All data is fictional sample data.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fff;--fg:#000;--mut:#666;--line:#e3e3e3;--soft:#efefef;--ac:#2347ff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#000;--fg:#fff;--mut:#9b9b9b;--line:#242424;--soft:#1c1c1c;--ac:#7c93ff;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#000;--fg:#fff;--mut:#9b9b9b;--line:#242424;--soft:#1c1c1c;--ac:#7c93ff;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+nav b{font:800 17px "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.02em}
+nav div{display:flex;gap:26px;align-items:center;font-size:14px}
+nav a:not(.btn){color:var(--mut);text-decoration:none;transition:color .2s}nav a:not(.btn):hover{color:var(--fg)}
+@media(max-width:700px){nav .btn{display:none}nav div{gap:14px;font-size:13px}nav b{font-size:15px}}
+h1,h2,.dt{font-family:"Bricolage Grotesque",Inter,sans-serif;margin:0;font-weight:800;letter-spacing:-.035em;line-height:.95}
+h1{font-size:clamp(46px,8.4vw,104px)}
+h2{font-size:clamp(34px,5.6vw,64px)}
+.dt{font-size:clamp(24px,4vw,32px);line-height:1}
+p{margin:0;color:var(--mut)}
+.lbl{font-size:11px;letter-spacing:.1em;font-weight:600;color:var(--mut);text-transform:uppercase}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;text-decoration:none;padding:15px 26px;border-radius:999px;border:1.5px solid var(--fg);background:var(--fg);color:var(--bg);font:600 14px Inter,sans-serif;cursor:pointer;transition:transform .2s,opacity .2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.97)}
+.btn.ghost{background:transparent;color:var(--fg)}
+.btn.full{width:100%}
+.btn:disabled{opacity:.25;cursor:not-allowed;transform:none}
+.btn .ar2{transition:transform .25s}.btn:hover .ar2{transform:translateX(4px)}
+:focus-visible{outline:2px solid var(--ac);outline-offset:3px}
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:30px;align-items:center;padding:72px 0 56px}
+@media(max-width:860px){.hero{grid-template-columns:1fr;padding-top:44px}}
+.w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.1em;margin-bottom:-.1em}
+.w>span{display:inline-block;animation:wd .9s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*110ms + .1s)}
+@keyframes wd{from{transform:translateY(105%)}}
+.red{position:relative;display:inline-block;margin:34px 0 6px;font:600 clamp(22px,3.6vw,34px) Inter,sans-serif;letter-spacing:.03em;font-variant-numeric:tabular-nums}
+.red i{position:absolute;inset:-5px -10px;background:var(--fg);animation:rd 7s cubic-bezier(.7,0,.2,1) infinite;transform:scaleX(0);transform-origin:left}
+@keyframes rd{0%,18%{transform:scaleX(0);transform-origin:left}36%,66%{transform:scaleX(1);transform-origin:left}82%,100%{transform:scaleX(0);transform-origin:right}}
+.tag{position:relative;height:20px;margin-bottom:22px}
+.tag b{position:absolute;left:0;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:600}
+.tag .a{animation:ta 7s infinite}.tag .b{color:var(--ac);opacity:0;animation:tb 7s infinite}
+@keyframes ta{0%,24%{opacity:1}30%,92%{opacity:0}98%,100%{opacity:1}}
+@keyframes tb{0%,32%{opacity:0}40%,70%{opacity:1}78%,100%{opacity:0}}
+.hero p.sub{font-size:19px;max-width:30em;margin-bottom:30px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.hub{width:100%;max-width:440px;margin:auto;display:block;overflow:visible}
+.hl{stroke:var(--mut);stroke-dasharray:3 6;animation:dash 1.6s linear infinite}
+@keyframes dash{to{stroke-dashoffset:-18}}
+.ng{animation:cut 9s infinite;animation-delay:calc(var(--i)*1s)}
+@keyframes cut{0%,50%{opacity:1}58%,88%{opacity:.1}96%,100%{opacity:1}}
+.pu{fill:none;stroke:var(--ac);transform-box:fill-box;transform-origin:center;animation:pu 3.2s ease-out infinite}
+@keyframes pu{from{transform:scale(1);opacity:.7}to{transform:scale(3.4);opacity:0}}
+.tick{border-block:1px solid var(--line);overflow:hidden;padding:20px 0;white-space:nowrap}
+.tick div{display:inline-flex;gap:46px;animation:mq 26s linear infinite;padding-right:46px}
+.tick span{font:800 clamp(30px,5vw,54px) "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.03em;color:transparent;-webkit-text-stroke:1.3px var(--fg)}
+.tick em{font-style:normal;font-size:clamp(30px,5vw,54px);color:var(--ac);align-self:center}
+@keyframes mq{to{transform:translateX(-50%)}}
+section{padding:96px 0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:52px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{position:relative;padding-top:24px}
+.step::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:var(--fg);transform:scaleX(0);transform-origin:left;transition:transform 1.1s cubic-bezier(.2,.8,.2,1) calc(var(--d)*140ms + .2s)}
+.step.in::before{transform:scaleX(1)}
+.step i{font:800 15px "Bricolage Grotesque",sans-serif;color:var(--ac);font-style:normal}
+.step h3{margin:30px 0 8px;font:800 22px/1.05 "Bricolage Grotesque",sans-serif;letter-spacing:-.02em}
+.step p{font-size:15px}
+.note{margin-top:40px;max-width:36em;font-size:14px}
+.win{--bg:#0a0a0a;--fg:#fff;--mut:#9a9a9a;--line:#262626;--soft:#262626;--ac:#7c93ff;background:var(--bg);color:var(--fg);max-width:540px;margin:48px auto 0;border-radius:26px;padding:22px 22px 26px;box-shadow:0 30px 80px rgba(0,0,0,.28),0 0 0 1px rgba(255,255,255,.06) inset}
+.dh{display:flex;justify-content:space-between;align-items:center}
+.dots{display:flex;gap:6px}.dots i{width:9px;height:9px;border-radius:50%;background:var(--soft)}
+.bar{height:2px;background:var(--line);margin:14px 0 22px;border-radius:2px;overflow:hidden}
+.bar i{display:block;height:2px;background:var(--ac);width:0;transition:width .7s cubic-bezier(.2,.8,.2,1)}
+.sc{display:flex;flex-direction:column;gap:14px}
+.sc>*{animation:up .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i)*70ms)}
+@keyframes up{from{opacity:0;transform:translateY(14px);filter:blur(5px)}}
+.sc p{font-size:14px}
+.inp{display:flex;align-items:center;gap:10px;border:1.5px solid var(--line);border-radius:14px;padding:0 16px;transition:border-color .2s,box-shadow .2s}
+.inp:focus-within{border-color:var(--ac);box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 22%,transparent)}
+.inp span{font-weight:600;color:var(--mut)}
+.inp input{flex:1;border:0;background:transparent;color:var(--fg);font:500 20px Inter,sans-serif;letter-spacing:.07em;padding:16px 0;outline:0;min-width:0}
+.err{font-size:13px;min-height:18px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;position:relative;overflow:hidden;border-radius:14px}
+.grid.sn::after{content:"";position:absolute;left:0;right:0;top:0;height:2px;background:var(--ac);box-shadow:0 0 22px 4px var(--ac);animation:bm 2.2s linear infinite}
+@keyframes bm{to{top:100%}}
+.lc{border:1px solid var(--line);border-radius:12px;padding:12px;position:relative;transition:all .3s;opacity:.45}
+.lc.on{border-color:var(--ac);opacity:1}.lc.done{opacity:1}
+.lc b{display:block;font-size:10px;letter-spacing:.1em;margin-bottom:10px;color:var(--mut)}
+.ln{height:4px;border-radius:2px;background:var(--soft);margin-top:7px}.ln.d{width:60%}
+.lc.done .ln:last-child{background:var(--ac)}
+.mg{display:none;position:absolute;right:10px;bottom:8px;color:var(--ac)}.on .mg{display:block;animation:fl 1s ease-in-out infinite alternate}
+@keyframes fl{to{transform:translate(-6px,-4px)}}
+.ft{display:flex;justify-content:space-between}
+.hit{border:1px solid var(--line);border-radius:14px;padding:14px 16px;display:flex;align-items:center;gap:14px}
+.hit>div{flex:1}
+.av{width:38px;height:38px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;flex:none}
+.num{font-size:20px;font-weight:500;letter-spacing:.03em;font-variant-numeric:tabular-nums;margin-top:2px}
+.wn{color:#ffb020;flex:none}
+.chip{align-self:flex-start;font-size:10px;letter-spacing:.1em;font-weight:600;border:1px solid var(--line);border-radius:999px;padding:5px 12px;text-transform:uppercase;color:var(--mut)}
+.row{display:flex;align-items:center;gap:14px;width:100%;text-align:left;font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:14px;padding:15px 16px;cursor:pointer;transition:border-color .2s}
+.row:hover{border-color:var(--mut)}.row.on{border-color:var(--ac)}
+.row span{flex:1;font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:2px}
+.row small{font-size:11px;font-weight:500;color:var(--mut);letter-spacing:.04em}
+.row.cs span{font-weight:500;font-size:13.5px}
+.sw{width:40px;height:24px;border-radius:99px;background:var(--soft);position:relative;flex:none;transition:background .25s}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:18px;height:18px;border-radius:50%;background:#fff;transition:transform .3s cubic-bezier(.3,1.5,.5,1)}
+.row.on .sw{background:var(--ac)}.row.on .sw::after{transform:translateX(16px)}
+.dash{border:1px solid var(--line);border-radius:18px;padding:18px}
+.dash .top{display:flex;justify-content:space-between}
+.big{font:800 68px/1 "Bricolage Grotesque",sans-serif;margin:8px 0 12px;letter-spacing:-.04em}
+.big small{font:600 11px Inter;letter-spacing:.1em;color:var(--mut);text-transform:uppercase;margin-left:6px}
+.seg{display:flex;height:6px;gap:3px;margin-bottom:8px}.seg i{display:block;height:6px;border-radius:3px;transition:width .8s cubic-bezier(.2,.8,.2,1)}
+.st{display:flex;align-items:center;gap:12px;padding:13px 6px;border-top:1px solid var(--line);border-radius:8px}
+.st.fl{animation:fh 1.2s}
+@keyframes fh{from{background:color-mix(in srgb,var(--ac) 30%,transparent)}}
+.st .av{width:30px;height:30px;font-size:13px}
+.st em{font-style:normal;flex:1;font-size:14px;font-weight:600}
+.st u{text-decoration:none;font:500 28px "Bricolage Grotesque",sans-serif;font-variant-numeric:tabular-nums}
+.two{display:flex;gap:10px;flex-wrap:wrap}.two .btn{flex:1}
+.flow{display:flex;align-items:center;justify-content:center;gap:12px;margin:56px 0 44px}
+.nd{display:flex;flex-direction:column;align-items:center;gap:12px;width:120px;text-align:center}
+.nd .av{width:76px;height:76px;font-size:26px;border-color:var(--fg)}
+.nd .av.k{background:var(--fg);color:var(--bg)}
+.tr{flex:1;max-width:130px;height:2px;background:var(--line);position:relative;overflow:hidden;margin-bottom:30px}
+.tr::after{content:"";position:absolute;top:0;left:-35%;width:35%;height:2px;background:var(--ac);animation:tr 1.8s linear infinite}
+@keyframes tr{to{left:100%}}
+.poll{max-width:540px;margin:0 auto;text-align:center;display:flex;flex-direction:column;gap:18px;align-items:center}
+.poll .two{width:100%}.btn.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.pg{display:none}.pg.on{display:block;animation:pgin .6s cubic-bezier(.2,.8,.2,1)}
+@keyframes pgin{from{opacity:0;transform:translateY(16px)}}
+nav a.br{color:var(--fg)}nav a.act{color:var(--fg);padding:4px 0;box-shadow:0 2px 0 var(--ac)}
+footer{padding:30px 0 48px;border-top:1px solid var(--line)}footer p{font-size:13px}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.2,.8,.2,1) calc(var(--d,0)*110ms),transform .9s cubic-bezier(.2,.8,.2,1) calc(var(--d,0)*110ms)}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv{opacity:1;transform:none}.step::before{transform:none}}
+
+/* ---------- PREMIUM UI REFRESH: visual styling only ---------- */
+:root{
+  --bg:#f6f4ed;
+  --fg:#20251f;
+  --mut:#73796f;
+  --line:#e2e1d7;
+  --soft:#eae9df;
+  --ac:#78845a;
+  color-scheme:light;
+}
+html{background:var(--bg)}
+body{
+  background:
+    radial-gradient(ellipse at 88% 7%,rgba(198,181,132,.16),transparent 31rem),
+    var(--bg);
+  color:var(--fg);
+}
+nav{
+  background:rgba(246,244,237,.88);
+  border-bottom:1px solid rgba(111,119,91,.18);
+}
+nav b{font-size:18px;letter-spacing:-.045em}
+nav a:not(.btn){font-weight:500}
+nav a:not(.btn):hover{color:var(--ac)}
+h1,h2,.dt,.step h3{letter-spacing:-.05em}
+h1{color:#20251f}
+h2{color:#252b22}
+.lbl{color:#858879;letter-spacing:.14em}
+.btn{
+  border:1px solid #303a2b;
+  background:#303a2b;
+  color:#fffdf7;
+  border-radius:12px;
+  padding:15px 23px;
+  box-shadow:0 5px 14px rgba(37,47,34,.10);
+}
+.btn:hover{
+  background:#48553c;
+  border-color:#48553c;
+  box-shadow:0 9px 22px rgba(37,47,34,.15);
+}
+.btn.ghost{
+  background:rgba(255,255,255,.38);
+  color:#303a2b;
+  border-color:#c9cbbd;
+  box-shadow:none;
+}
+.btn.ghost:hover{background:#eeeee4;border-color:#929b7b}
+:focus-visible{outline-color:#a58a50}
+.hero{padding-top:88px;padding-bottom:76px;gap:42px}
+.hero p.sub{color:#687064;line-height:1.75;max-width:29em}
+.red{color:#5b6847}
+.red i{background:#303a2b}
+.tag .b{color:#78845a}
+.hub{filter:drop-shadow(0 18px 25px rgba(54,63,43,.08))}
+.tick{
+  background:#303a2b;
+  border-block:1px solid #303a2b;
+  padding:17px 0;
+}
+.tick span{-webkit-text-stroke:1.2px rgba(250,248,239,.72)}
+.tick em{color:#c7b17c}
+section{padding:108px 0}
+.steps{gap:24px}
+.step{
+  padding:25px 20px 22px;
+  border:1px solid #e1e1d6;
+  border-radius:16px;
+  background:rgba(255,255,255,.48);
+  min-height:205px;
+  transition:transform .25s,background .25s,border-color .25s;
+}
+.step:hover{transform:translateY(-5px);background:#fffdf8;border-color:#c9cdbb}
+.step::before{left:20px;right:20px;top:0;background:#87936a;height:3px}
+.step h3{margin-top:27px;color:#2b3327}
+.step p{line-height:1.7;color:#73796f}
+.step i{color:#87936a}
+.note{padding-left:16px;border-left:2px solid #c2ad79;line-height:1.75}
+.win{
+  --bg:#222a22;
+  --fg:#f7f5ed;
+  --mut:#a9b09f;
+  --line:#465044;
+  --soft:#394336;
+  --ac:#c5b17b;
+  border:1px solid rgba(255,255,255,.10);
+  border-radius:22px;
+  box-shadow:0 28px 70px rgba(35,43,32,.20),0 2px 8px rgba(35,43,32,.08);
+}
+.win .btn{background:#c5b17b;border-color:#c5b17b;color:#222a22;box-shadow:none}
+.win .btn:hover{background:#d4c394;border-color:#d4c394}
+.win .btn.ghost{background:transparent;color:#f7f5ed;border-color:#687260}
+.win .btn:disabled{opacity:.35}
+.inp{border-radius:12px;background:rgba(255,255,255,.025)}
+.inp:focus-within{border-color:var(--ac);box-shadow:0 0 0 4px color-mix(in srgb,var(--ac) 18%,transparent)}
+.lc{border-radius:11px;background:rgba(255,255,255,.018)}
+.lc.on,.row.on{border-color:var(--ac)}
+.hit{border-radius:12px;background:rgba(255,255,255,.025)}
+.chip{border-color:#56604f;color:#c4c9ba}
+.row{border-radius:12px}
+.row:hover{border-color:#8b967d}
+.dash{border-radius:15px;background:rgba(255,255,255,.025)}
+.av{border-color:#65705e}
+.flow{margin:64px 0 52px}
+.nd .av{border-color:#87936a;background:#f0efe6;color:#303a2b}
+.nd .av.k{background:#303a2b;color:#f7f5ed;border-color:#303a2b}
+.tr::after{background:#a58a50}
+.poll{padding:34px 30px;border:1px solid #e3e1d5;border-radius:20px;background:rgba(255,255,255,.52)}
+.poll>p{line-height:1.8;max-width:34em}
+.poll h2{line-height:1.12}
+.poll .btn.ghost{background:transparent}
+.poll .btn.on{background:#78845a;border-color:#78845a;color:white}
+footer{border-color:#deded2;background:rgba(255,255,255,.20)}
+footer p{color:#858879}
+.pg{min-height:60vh}
+#p-plans .flow .lbl{color:#7c8273}
+@media(max-width:860px){
+  .hero{padding-top:58px;padding-bottom:52px}
+  section{padding:76px 0}
+}
+@media(max-width:700px){
+  .wrap{padding:0 19px}
+  nav .wrap{height:60px}
+  nav div{gap:12px}
+  nav a:not(.btn){font-size:12px}
+  nav b{font-size:16px}
+  .hero{gap:28px}
+  h1{font-size:clamp(43px,11vw,68px)}
+  .hero p.sub{font-size:16px}
+  .hub{max-width:350px}
+  .steps{gap:13px}
+  .step{min-height:0;padding:22px 17px}
+  .poll{padding:27px 18px}
+  .flow{gap:6px;margin:42px 0}
+  .nd{width:94px}
+  .nd .av{width:62px;height:62px}
+  .tr{max-width:50px}
+}
+@media(max-width:420px){
+  nav div{gap:9px}
+  nav a:not(.btn){font-size:11px}
+  .cta .btn{flex:1;padding:14px 15px}
+  .win{padding:18px 15px 20px}
+  .big{font-size:58px}
+}
+@media(prefers-reduced-motion:reduce){
+  .step:hover{transform:none}
+}
+
+
+/* ---------- LIGHT COLOUR REFINEMENT ---------- */
+:root{
+  --bg:#fbfaf6;
+  --fg:#30352d;
+  --mut:#85897d;
+  --line:#e9e7de;
+  --soft:#f1f0e9;
+  --ac:#9aa77a;
+  color-scheme:light;
+}
+@media(prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#fbfaf6;--fg:#30352d;--mut:#85897d;
+    --line:#e9e7de;--soft:#f1f0e9;--ac:#9aa77a;
+    color-scheme:light;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#fbfaf6;--fg:#30352d;--mut:#85897d;
+  --line:#e9e7de;--soft:#f1f0e9;--ac:#9aa77a;
+  color-scheme:light;
+}
+body{
+  background:
+    radial-gradient(ellipse at 86% 8%,rgba(218,207,174,.20),transparent 34rem),
+    radial-gradient(ellipse at 8% 42%,rgba(225,231,211,.22),transparent 30rem),
+    #fbfaf6;
+}
+nav{background:rgba(251,250,246,.91)}
+.btn{background:#788866;border-color:#788866;color:#fff}
+.btn:hover{background:#687957;border-color:#687957}
+.btn.ghost{background:#fffefa;color:#687957;border-color:#dfe2d4}
+.btn.ghost:hover{background:#f2f3eb;border-color:#bfc9ae}
+.tick{background:#f0f1e9;border-color:#e4e6d9}
+.tick span{-webkit-text-stroke:1.2px #8b9676}
+.tick em{color:#a88e58}
+.step{background:rgba(255,255,252,.78);border-color:#e8e8df}
+.step:hover{background:#fff;border-color:#cfd7c2}
+.step::before{background:#a4b18a}
+.step i{color:#8b9872}
+.step h3{color:#3c4436}
+.win{
+  --bg:#fffefa;
+  --fg:#343a30;
+  --mut:#858b7e;
+  --line:#e6e7dd;
+  --soft:#f0f1e9;
+  --ac:#8d9c70;
+  background:#fffefa;
+  color:#343a30;
+  border:1px solid #e7e8df;
+  box-shadow:0 22px 58px rgba(91,101,76,.10),0 2px 8px rgba(91,101,76,.04);
+}
+.win .btn{background:#82916b;border-color:#82916b;color:#fff}
+.win .btn:hover{background:#71815c;border-color:#71815c}
+.win .btn.ghost{background:#fffefa;color:#687957;border-color:#dfe2d4}
+.win .btn.ghost:hover{background:#f2f3eb}
+.win .inp{background:#fff;border-color:#e5e6dc}
+.win .inp input{color:#343a30}
+.win .inp span{color:#858b7e}
+.win .lc{background:#fbfbf7;border-color:#e6e7dd}
+.win .hit{background:#fbfbf7;border-color:#e6e7dd}
+.win .row{background:#fffefa;border-color:#e6e7dd}
+.win .row:hover{border-color:#aab59a}
+.win .dash{background:#fbfbf7;border-color:#e6e7dd}
+.win .chip{border-color:#dfe2d4;color:#7d8672}
+.win .av{border-color:#dfe2d4}
+.win .st{border-color:#e8e9e0}
+.win .big{color:#343a30}
+.win .bar{background:#e8e9e0}
+.win .bar i{background:#91a078}
+.win .seg i:first-child{background:#91a078!important}
+.win .seg i:nth-child(2){background:#c9cdb9!important}
+.win .seg i:nth-child(3){background:#e4e6dd!important}
+.win .lc.on,.win .row.on{border-color:#9aa77a}
+.win .lc.done .ln:last-child{background:#9aa77a}
+.win .sw{background:#e7e9df}
+.win .row.on .sw{background:#9aa77a}
+.win .row.on .sw::after{background:#fff}
+.win .wn{color:#b69a61}
+.win .mg{color:#8d9c70}
+.win .bar i{background:#9aa77a}
+.win .st.fl{animation-name:fh}
+.poll{background:rgba(255,255,252,.82);border-color:#e8e7dd}
+.poll .btn.on{background:#82916b;border-color:#82916b;color:#fff}
+.nd .av{background:#f0f2e9;color:#667653;border-color:#dfe4d4}
+.nd .av.k{background:#82916b;color:#fff;border-color:#82916b}
+.tr{background:#e5e7dc}
+.tr::after{background:#a88e58}
+footer{background:#f7f6f0}
+@media(max-width:700px){
+  .win{box-shadow:0 14px 36px rgba(91,101,76,.09)}
+}
+
+
+/* ---------- PROJECT PHOTO GALLERY ---------- */
+.photo-section{padding:86px 0 94px;background:linear-gradient(180deg,#f7f6ef 0%,#fbfaf6 100%);border-bottom:1px solid #ecebe2}
+.photo-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:36px;margin-bottom:34px}
+.photo-heading h2{font-size:clamp(34px,5vw,56px);line-height:1.02;margin-top:15px}
+.photo-heading h2 span{color:#82916b}
+.photo-heading>p{max-width:370px;line-height:1.8;font-size:15px}
+.photo-grid{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:18px;align-items:stretch}
+.photo-card{position:relative;overflow:hidden;border:1px solid #e8e7dd;border-radius:18px;background:#fffefa;min-width:0;box-shadow:0 12px 32px rgba(71,81,58,.06);transition:transform .28s,box-shadow .28s}
+.photo-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(71,81,58,.11)}
+.photo-card img{display:block;width:100%;height:230px;object-fit:cover;transition:transform .5s}
+.photo-card-main img{height:260px}
+.photo-card:hover img{transform:scale(1.035)}
+.photo-caption{padding:20px 20px 22px}
+.photo-caption span{font-size:10px;letter-spacing:.14em;font-weight:700;color:#899477}
+.photo-caption h3{font:700 21px/1.15 "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.035em;color:#343a30;margin:11px 0 7px}
+.photo-caption p{font-size:13px;line-height:1.65;color:#85897d}
+.photo-credit{font-size:11px!important;margin-top:18px;color:#9a9d92!important}
+.photo-credit a{color:#788866;text-decoration:none}
+.photo-credit a:hover{text-decoration:underline}
+@media(max-width:800px){.photo-grid{grid-template-columns:1fr 1fr}.photo-card-main{grid-column:span 2}.photo-card-main img{height:260px}.photo-heading{align-items:flex-start;flex-direction:column;gap:15px}.photo-heading>p{max-width:560px}}
+@media(max-width:520px){.photo-section{padding:64px 0}.photo-grid{grid-template-columns:1fr;gap:14px}.photo-card-main{grid-column:auto}.photo-card img,.photo-card-main img{height:220px}.photo-caption{padding:17px 17px 19px}}
+
+
+/* ---------- PAGE-SPECIFIC PHOTO BANNERS ---------- */
+.page-photo{display:grid;grid-template-columns:1.05fr .95fr;gap:30px;align-items:center;margin:34px 0 46px;padding:16px;border:1px solid #e8e7dd;border-radius:22px;background:#fffefa;box-shadow:0 14px 36px rgba(71,81,58,.055)}
+.page-photo.reverse{grid-template-columns:.95fr 1.05fr}
+.page-photo.reverse img{order:2}
+.page-photo img{width:100%;height:270px;display:block;object-fit:cover;border-radius:15px}
+.page-photo-copy{padding:18px 24px}
+.page-photo-copy .lbl{color:#899477}
+.page-photo-copy h3{font:800 clamp(25px,3.4vw,38px)/1.05 "Bricolage Grotesque",Inter,sans-serif;letter-spacing:-.045em;color:#343a30;margin:13px 0}
+.page-photo-copy p{font-size:14px;line-height:1.8;color:#85897d;max-width:35em}
+.page-photo-credit{font-size:10px!important;margin-top:14px;color:#9a9d92!important}
+.page-photo-credit a{color:#788866;text-decoration:none}
+@media(max-width:700px){.page-photo,.page-photo.reverse{grid-template-columns:1fr;gap:0;padding:11px;margin:25px 0 34px}.page-photo.reverse img{order:0}.page-photo img{height:210px}.page-photo-copy{padding:18px 9px 12px}}
+
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="br" href="#home" style="text-decoration:none"><b>Data removal</b></a><div><a class="lk" href="#how">How it works</a><a class="lk" href="#demo">Demo</a><a class="lk" href="#plans">Plans</a><a class="btn" href="#demo" style="padding:10px 20px">Check my number</a></div></div></nav>
+<div class="pg on" id="p-home"><div class="wrap">
+  <div class="hero">
+    <div>
+      <h1><span class="w" style="--i:0"><span>Your</span></span> <span class="w" style="--i:1"><span>number</span></span> <span class="w" style="--i:2"><span>belongs</span></span> <span class="w" style="--i:3"><span>to&nbsp;you.</span></span></h1>
+      <div class="red">+91 98765 43210<i></i></div>
+      <div class="tag"><b class="a">Exposed on 6 public listings</b><b class="b">Removal requested</b></div>
+      <p class="sub">Find the public listings that expose your phone number in India, authorise removal, and track every request from one dashboard.</p>
+      <div class="cta"><a class="btn" href="#demo">Check my number <span class="ar2">→</span></a><a class="btn ghost" href="#how">How it works</a></div>
+    </div>
+    <svg class="hub" id="hub" viewBox="0 0 300 300" role="img" aria-label="A phone connected to eight websites that are cut off one by one"></svg>
+  </div>
+</div>
+<div class="tick" aria-hidden="true"><div id="mq"></div></div>
+<section class="photo-section">
+  <div class="wrap">
+    <div class="photo-heading">
+      <div><span class="lbl">Privacy in everyday life</span><h2>Make your digital life<br><span>more private.</span></h2></div>
+      <p>Your phone number is personal. Your online presence should be yours to control — from the devices you use to the information shared across the web.</p>
+    </div>
+    <div class="photo-grid">
+      <article class="photo-card photo-card-main">
+        <img src="images/home-phone.jpg" alt="Hands holding a smartphone on a clean desk" loading="lazy">
+        <div class="photo-caption"><span>01 / MOBILE PRIVACY</span><h3>Your number. Your choice.</h3><p>Take control of where your contact details appear.</p></div>
+      </article>
+      <article class="photo-card">
+        <img src="images/data-scan.jpg" alt="Person using a smartphone beside a laptop" loading="lazy">
+        <div class="photo-caption"><span>02 / PERSONAL DATA</span><h3>Know what is exposed.</h3><p>Understand your digital footprint across public listings.</p></div>
+      </article>
+      <article class="photo-card">
+        <img src="images/security-workspace.jpg" alt="Smartphone and laptop in a calm home workspace" loading="lazy">
+        <div class="photo-caption"><span>03 / DIGITAL SAFETY</span><h3>Stay in control.</h3><p>Keep your personal information private and protected.</p></div>
+      </article>
+    </div>
+    <p class="photo-credit">Project visuals: AI-generated images included in the images folder.</p>
+  </div>
+</section>
+</div>
+<div class="pg" id="p-how"><div class="wrap">
+  <section>
+    <h2 class="rv">Four steps.<br>One dashboard.</h2>
+    <div class="page-photo rv">
+      <img src="images/data-scan.jpg" alt="Person working with a laptop and smartphone while reviewing digital security information" loading="lazy">
+      <div class="page-photo-copy"><span class="lbl">A clear process</span><h3>See where your number appears. Take the next step with confidence.</h3><p>From number verification to removal tracking, the process is designed to keep you informed and in control at every stage.</p><p class="page-photo-credit">Project visual: included locally in the images folder.</p></div>
+    </div>
+    <div class="steps">
+      <div class="step rv" style="--d:1"><i>01</i><h3>Verify your number</h3><p>Confirm the number is yours with a one-time code.</p></div>
+      <div class="step rv" style="--d:2"><i>02</i><h3>Scan public listings</h3><p>We check supported public listings for your number.</p></div>
+      <div class="step rv" style="--d:3"><i>03</i><h3>Authorise removal</h3><p>You pick the listings. We send the requests for you.</p></div>
+      <div class="step rv" style="--d:4"><i>04</i><h3>Track every request</h3><p>Removed, pending or not removable, all in one place.</p></div>
+    </div>
+    <p class="note rv">Removal depends on each site replying, so some listings will stay marked Not removable.</p>
+    <div class="rv" style="margin-top:36px"><a class="btn" href="#demo">Try the demo <span class="ar2">→</span></a></div>
+  </section>
+</div></div>
+<div class="pg" id="p-demo"><div class="wrap">
+  <section>
+    <h2 class="rv">Try it yourself.</h2>
+    <p class="rv" style="margin-top:14px;max-width:34em">Type any number. The demo code is 123456. Every listing is fictional and nothing is saved or sent.</p>
+    <div class="page-photo reverse rv">
+      <img src="images/demo-scan.jpg" alt="Person reviewing cybersecurity information on a laptop" loading="lazy">
+      <div class="page-photo-copy"><span class="lbl">Interactive walkthrough</span><h3>A simple preview of your privacy journey.</h3><p>Try the sample verification, scan, selection and dashboard flow. This is a concept demonstration only; it does not contact websites or submit real removal requests.</p><p class="page-photo-credit">Project visual: included locally in the images folder.</p></div>
+    </div>
+    <div class="win rv">
+      <div class="dh"><span class="lbl">Data removal · Concept</span><div class="dots"><i></i><i></i><i></i></div></div>
+      <div class="bar"><i id="pb"></i></div>
+      <div id="s"></div>
+    </div>
+  </section>
+</div></div>
+<div class="pg" id="p-plans"><div class="wrap">
+  <section>
+    <h2 class="rv" style="text-align:center">Subscription model.</h2>
+    <div class="page-photo rv">
+      <img src="images/plans-dashboard.jpg" alt="Person using a smartphone and laptop in a digital security themed workspace" loading="lazy">
+      <div class="page-photo-copy"><span class="lbl">Ongoing protection</span><h3>Privacy is not a one-time task.</h3><p>A subscription concept can support repeat scans and request tracking over time, helping users understand which removal requests are complete and which still need attention.</p><p class="page-photo-credit">Project visual: included locally in the images folder.</p></div>
+    </div>
+    <div class="flow rv">
+      <div class="nd"><div class="av" id="u1"></div><span class="lbl">User</span></div><div class="tr"></div>
+      <div class="nd"><div class="av k">✓</div><span class="lbl">Privacy platform</span></div><div class="tr"></div>
+      <div class="nd"><div class="av">▤</div><span class="lbl">Removal requests</span></div>
+    </div>
+    <div class="poll rv">
+      <p>You subscribe. The platform sends removal requests and re-scans, so your number stays off random websites.</p>
+      <h2 style="font-size:clamp(26px,4vw,38px)">Would you pay to remove your data?</h2>
+      <div class="two"><button class="btn" data-a="pay" data-v="Yes">Yes, I would</button><button class="btn ghost" data-a="pay" data-v="Not sure">Not sure</button></div>
+      <div class="lbl" id="pr" aria-live="polite"></div>
+    </div>
+    <div style="text-align:center;margin-top:40px"><a class="btn ghost" href="#home">Back to home</a></div>
+  </section>
+</div></div>
+<footer><div class="wrap"><p>Concept prototype · India. Every listing and result on this page is fictional sample data.</p></div></footer>
+<script>
+const $=s=>document.querySelector(s);
+let step=0,num='',cons=0,T=[],sel={1:1,3:0,5:1},D={r:4,p:3,x:2};
+const mk=()=>'+91 XXXXX XX'+(num.slice(-3)||'123');
+const user='<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>';
+const warn='<svg class="wn" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v5M12 17.5v.5"/></svg>';
+const mag='<svg class="mg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg>';
+$('#u1').innerHTML=user;
+$('#mq').innerHTML=[0,1].map(()=>['Loan','Credit card','Opportunity','Loan','Credit card','Opportunity'].map(w=>`<span>${w}</span><em>✕</em>`).join('')).join('');
+(function(){let s='<circle class="pu" cx="150" cy="150" r="42"/><circle class="pu" cx="150" cy="150" r="42" style="animation-delay:1.6s"/>';
+for(let i=0;i<8;i++){const a=i*Math.PI/4+Math.PI/8,x=150+120*Math.cos(a),y=150+120*Math.sin(a);
+s+=`<g class="ng" style="--i:${i}"><line class="hl" x1="150" y1="150" x2="${x}" y2="${y}"/><rect x="${x-18}" y="${y-13}" width="36" height="26" rx="4" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.5"/><line x1="${x-12}" y1="${y-4}" x2="${x+12}" y2="${y-4}" stroke="var(--fg)"/><line x1="${x-12}" y1="${y+4}" x2="${x+3}" y2="${y+4}" stroke="var(--mut)"/></g>`}
+$('#hub').innerHTML=s+'<rect x="116" y="90" width="68" height="120" rx="12" fill="var(--bg)" stroke="var(--fg)" stroke-width="2.2"/><circle cx="150" cy="128" r="10" fill="none" stroke="var(--fg)" stroke-width="1.6"/><rect x="130" y="150" width="40" height="5" rx="2" fill="var(--fg)"/><rect x="130" y="162" width="28" height="4" rx="2" fill="var(--mut)"/>'})();
+const H=t=>`<div class="dt">${t}</div>`;
+const S=[
+()=>H('Find your<br>exposed data.')+'<p>Enter your 10-digit mobile number.</p><div class="inp"><span>+91</span><input id="n" type="tel" inputmode="numeric" maxlength="10" placeholder="98765 43210" aria-label="Mobile number" autocomplete="off"></div><div class="err" id="e"></div><button class="btn full" id="b" disabled data-a="next">Send OTP <span class="ar2">→</span></button>',
+()=>H('Verify<br>your number.')+`<p>We sent a 6-digit code to +91 ${num.slice(0,2)}XXXXX${num.slice(-3)}.</p><div class="inp"><input id="o" type="tel" inputmode="numeric" maxlength="6" placeholder="6-digit code" aria-label="OTP" autocomplete="off"></div><div class="err" id="e"></div><span class="chip">Demo code · 123456</span><button class="btn full" id="b" disabled data-a="verify">Verify</button>`,
+()=>H('Scanning supported<br>public listings.')+'<div class="grid sn">'+[1,2,3,4,5,6].map((k,i)=>`<div class="lc" id="c${i}"><b>Public listing 0${k}</b><div class="ln"></div><div class="ln d"></div><div class="ln"></div>${mag}</div>`).join('')+'</div><div class="lbl ft"><span>Searching for your phone number</span><span id="ct">00 / 06</span></div>',
+()=>H('Public exposure<br>found.')+[1,3,5].map(k=>`<div class="hit"><div><div class="lbl">Public listing 0${k}</div><div class="num">${mk()}</div></div>${warn}</div>`).join('')+'<span class="chip">Sample data · Fictional</span><button class="btn full" data-a="next">Choose what to remove <span class="ar2">→</span></button>',
+()=>H('With your<br>permission.')+[1,3,5].map(k=>`<button class="row ${sel[k]?'on':''}" role="switch" aria-checked="${!!sel[k]}" data-a="row" data-k="${k}"><span>Listing 0${k}<small>${sel[k]?'Selected':'Eligible · Not selected'}</small></span><i class="sw"></i></button>`).join('')+`<button class="row cs ${cons?'on':''}" role="switch" aria-checked="${!!cons}" data-a="cons"><span>I authorise removal requests on my behalf.</span><i class="sw"></i></button><button class="btn full" id="b" data-a="auth" ${cons&&Object.values(sel).some(Boolean)?'':'disabled'}>Authorise removal</button>`,
+()=>H('Your privacy<br>dashboard.')+`<div class="dash"><div class="top"><span class="lbl">Removal requests</span><span class="chip">Demo data</span></div><div class="big"><span id="tt">00</span><small>Tracked</small></div><div class="seg"><i id="sa" style="background:var(--ac)"></i><i id="sb" style="background:var(--mut)"></i><i id="sc" style="background:var(--line)"></i></div><div class="st" id="rr"><span class="av">✓</span><em>Removed</em><u id="dr">00</u></div><div class="st" id="rp"><span class="av">◷</span><em>Pending</em><u id="dp">00</u></div><div class="st"><span class="av">×</span><em>Not removable</em><u id="dx">00</u></div></div><p>Status updates as each site replies.</p><div class="two"><a class="btn" href="#plans">See the subscription</a><button class="btn ghost" data-a="restart">Start over</button></div>`
+];
+const p2=n=>String(n).padStart(2,'0');
+function cnt(el,to){const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/900);el.textContent=p2(Math.round(to*p));if(p<1)requestAnimationFrame(f)})(t0)}
+function scr(el,fin){let n=0;const id=setInterval(()=>{n++;el.textContent=[...fin].map((c,i)=>(c==' '||c=='+'||i<n/1.5)?c:'0123456789'[Math.random()*10|0]).join('');if(n>fin.length*1.5){clearInterval(id);el.textContent=fin}},40);T.push(id)}
+function paint(f){[['dr',D.r],['dp',D.p],['dx',D.x]].forEach(([k,v])=>$('#'+k).textContent=p2(v));$('#sa').style.width=D.r/9*100+'%';$('#sb').style.width=D.p/9*100+'%';$('#sc').style.width=D.x/9*100+'%';
+if(f)['#rr','#rp'].forEach(q=>{const e=$(q);e.classList.remove('fl');void e.offsetWidth;e.classList.add('fl')})}
+function go(n){T.forEach(t=>{clearTimeout(t);clearInterval(t)});T=[];step=n;
+const s=$('#s');s.innerHTML='<div class="sc">'+S[n]()+'</div>';[...s.firstChild.children].forEach((c,i)=>c.style.setProperty('--i',i));$('#pb').style.width=((n+1)/6*100)+'%';
+if(n==0){const i=$('#n'),b=$('#b'),ok=()=>/^[6-9]\d{9}$/.test(num);i.value=num;b.disabled=!ok();i.oninput=()=>{i.value=i.value.replace(/\D/g,'');num=i.value;b.disabled=!ok();$('#e').textContent=num.length==10&&!ok()?'Enter a valid Indian mobile number (starts with 6 to 9).':''}}
+if(n==1){const i=$('#o'),b=$('#b');i.oninput=()=>{i.value=i.value.replace(/\D/g,'');b.disabled=i.value.length!=6;$('#e').textContent=''}}
+if(n==2){let k=0;const u=()=>{for(let i=0;i<6;i++)$('#c'+i).className='lc'+(i==k?' on':i<k?' done':'');$('#ct').textContent='0'+k+' / 06'};u();
+T.push(setInterval(()=>{k++;u();if(k>=6){T.forEach(clearInterval);$('.grid').classList.remove('sn');T.push(setTimeout(()=>go(3),900))}},800))}
+if(n==3)document.querySelectorAll('.num').forEach(e=>scr(e,e.textContent));
+if(n==5){D={r:4,p:3,x:2};paint();$('#sa').style.width=$('#sb').style.width=$('#sc').style.width='0';T.push(setTimeout(()=>paint(),60));cnt($('#tt'),9);
+T.push(setTimeout(()=>{D.p--;D.r++;paint(1)},3500));T.push(setTimeout(()=>{D.p--;D.r++;paint(1)},6500))}}
+const chk=()=>{const b=$('#b');if(b&&step==4)b.disabled=!(cons&&Object.values(sel).some(Boolean))};
+document.addEventListener('click',e=>{const el=e.target.closest('[data-a]');if(!el)return;const a=el.dataset.a;
+if(a=='next')go(step+1);
+else if(a=='verify'){if($('#o').value=='123456')go(2);else $('#e').textContent='Wrong code. Use the demo code 123456.'}
+else if(a=='row'){const k=el.dataset.k;sel[k]=sel[k]?0:1;el.classList.toggle('on',!!sel[k]);el.setAttribute('aria-checked',!!sel[k]);el.querySelector('small').textContent=sel[k]?'Selected':'Eligible · Not selected';chk()}
+else if(a=='cons'){cons=cons?0:1;el.classList.toggle('on',!!cons);el.setAttribute('aria-checked',!!cons);chk()}
+else if(a=='auth'){el.disabled=true;el.textContent='Sending requests…';T.push(setTimeout(()=>go(5),1400))}
+else if(a=='pay'){document.querySelectorAll('[data-a=pay]').forEach(b=>b.classList.toggle('on',b==el));$('#pr').textContent='Noted: '+el.dataset.v+'. Thanks for the feedback.'}
+else if(a=='restart'){sel={1:1,3:0,5:1};cons=0;num='';go(0)}});
+document.addEventListener('keydown',e=>{if(e.key=='Enter'&&e.target.tagName=='INPUT'){const b=$('#b');if(b&&!b.disabled)b.click()}});
+const io='IntersectionObserver'in window?new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.15}):null;
+document.querySelectorAll('.rv').forEach(e=>io?io.observe(e):e.classList.add('in'));
+go(0);
+const R=['home','how','demo','plans'];
+function route(){let h=location.hash.slice(1);if(!R.includes(h))h='home';document.querySelectorAll('.pg').forEach(p=>p.classList.toggle('on',p.id=='p-'+h));document.querySelectorAll('nav a.lk').forEach(a=>a.classList.toggle('act',a.getAttribute('href')=='#'+h));scrollTo(0,0)}
+addEventListener('hashchange',route);route();
+</script>
+</body>
+</html>
